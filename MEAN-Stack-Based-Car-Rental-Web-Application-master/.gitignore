@@ -1,0 +1,9 @@
+#Node Modules
+server/node_modules/**
+client/node_modules/**
+
+#configuration file
+server/configure.js
+
+#bower components
+client/bower_components/**
